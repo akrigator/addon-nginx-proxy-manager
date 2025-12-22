@@ -17,6 +17,15 @@ ports:
   80/tcp: 80
   81/tcp: 81
   443/tcp: 443
+  32400/tcp: 32400
+  1723/tcp: 1723
+  1701/udp: 1701
+  500/udp: 500
+  4500/udp: 4500
+  1194/udp: 1194
+  5000/tcp: 5000
+  5001/tcp: 5001
+  6690/tcp: 6690
 map:
   - addon_config:rw
 backup_exclude:
