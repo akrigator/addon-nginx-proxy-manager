@@ -1,5 +1,5 @@
 ---
-name: Nginx Proxy Manager
+name: Nginx Proxy Manager & Streams
 version: dev
 slug: nginxproxymanager
 description: Manage Nginx proxy hosts with a simple, powerful interface
@@ -17,7 +17,6 @@ ports:
   80/tcp: 80
   81/tcp: 81
   443/tcp: 443
-  32400/tcp: 32400
   1723/tcp: 1723
   1701/udp: 1701
   500/udp: 500

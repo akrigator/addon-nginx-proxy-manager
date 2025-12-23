@@ -3,3 +3,11 @@ network:
   80/tcp: HTTP Entrance port
   81/tcp: NGinx Proxy Manager Admin web interface
   443/tcp: HTTPS/SSL Entrance port
+  1723/tcp: Synolgy VPN Server
+  1701/udp: Synolgy VPN Server
+  500/udp: Synolgy VPN Server
+  4500/udp: Synolgy VPN Server
+  1194/udp: Synolgy VPN Server
+  5000/tcp: Synolgy DSM (http)
+  5001/tcp: Synolgy DSM (https)
+  6690/tcp: Synolgy Drive
